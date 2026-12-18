@@ -38,7 +38,9 @@ The project uses GeoPandas for spatial data processing and Matplotlib for geogra
 | Matplotlib | Data visualization and map generation |
 | adjustText | Automated district label adjustment |
 | Jupyter Notebook | Interactive analysis and documentation |
+### Coordinate Reference System and Area
 
+The notebook assigns the WGS 84 coordinate reference system (EPSG:4326). District area values are obtained from the existing `SUM_area` attribute.
 ## Dataset
 
 The project uses a geospatial shapefile containing the administrative boundaries of Nepal's 77 districts across seven provinces.
